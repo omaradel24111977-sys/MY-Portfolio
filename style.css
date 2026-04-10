@@ -1,0 +1,55 @@
+
+:root{
+  --main-color:beige;
+
+}
+
+
+header{
+    display: flex;
+   justify-content: space-between;
+   align-items: center;
+   background-color: rgb(89, 245, 245);
+}
+nav a {
+    text-decoration: none;
+    color: rgb(0, 6, 11);
+    padding:10px;
+}
+nav a:hover{
+background-color: burlywood;
+}
+.hero{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background-color: var(--main-color);
+    padding:40px;
+
+}
+
+.skill {
+    
+    display: flex;
+    margin: 15px;
+    padding: 10px;
+    justify-content: space-between;
+  
+}
+.skill-box{
+background-color: var(--main-color);
+padding: 10px;
+  border: solid;
+    border-radius: 2px;
+    margin: 20px;
+
+}
+
+.contact form{
+
+}
+
+.contact-design{}
+
+
+
